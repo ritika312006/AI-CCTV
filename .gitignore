@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (if any)
+venv/
+.env/
+
+# Model files (VERY IMPORTANT - big size)
+*.pt
+*.pth
+
+# Images & alerts (generated files)
+alerts/
+*.jpg
+*.png
+
+# Logs
+*.txt
+
+# System files
+.DS_Store
+Thumbs.db
